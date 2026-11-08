@@ -15,6 +15,7 @@ Video vertical para TikTok del **Alce Profesor** explicando cómo ganar monedas 
 | ¿Es más fácil ganar como Alce o como Soldado? | `video_alces_vs_soldados.py` | ~35 s |
 | Ranking de TODAS las clases de Soldado | `video_ranking_soldados.py` | ~57,5 s |
 | Ranking de TODAS las skins de Alce | `video_ranking_skins.py` | ~94 s |
+| ¡Alces Vs Canadá tiene Discord! | `video_discord.py` | ~40 s |
 
 El ranking agrega barra de nota animada, íconos de equipo dibujados, tabla final,
 música de fondo sintetizada, whoosh en transiciones, ding en cada nota y redoble antes de Pyro.
@@ -48,3 +49,8 @@ El guion está en la lista `SCRIPT` de `generate_video.py`.
 - Subtítulos sincronizados frase por frase, con palabras clave en amarillo (`*así*` en el guion).
 - Cada tarjeta dura su narración + 0,5 s.
 - `python video_ranking_skins.py --muestras` genera 5 fotogramas y 10 s de voz en `output/muestras_skins/`.
+
+### Discord
+- Mismo motor y voz que el ranking de skins; acentos en azul Discord (#5865F2) + amarillo.
+- Ícono genérico de burbujas de chat (no el logo oficial) y emojis con Noto Color Emoji.
+- `python video_discord.py --muestras` genera 4 fotogramas y 10 s de audio en `output/muestras_discord/`.
